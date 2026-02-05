@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Virtual Environment (DON'T PUSH!)
+.venv/
+venv/
+env/
+
+# Data & Models - Large Files (DON'T PUSH!)
+data/
+models/
+*.bin
+*.pth
+*.ckpt
+
+# Keep only the fine-tuned LoRA adapters (small - OK to push)
+# output/final_model/ can be included if you want to share the trained model
+# Comment out these lines if you want to include the trained model:
+output/checkpoint-*/
+output/runs/
+
+# If you DON'T want to share the trained model, uncomment:
+# output/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+logs/
+*.log
+wandb/
+tensorboard/
+
+# OS
+Thumbs.db
+
+# HuggingFace Cache (DON'T PUSH!)
+.cache/
+~/.cache/huggingface/
+
+# Temporary files
+*.tmp
+*.temp
+.ipynb_checkpoints/

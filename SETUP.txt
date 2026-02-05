@@ -1,0 +1,113 @@
+================================================================================
+FINE-TUNING CODE GENERATION ASSISTANT - QUICK SETUP
+================================================================================
+
+MODEL: Salesforce/codegen-350M-mono (350M parameters)
+
+================================================================================
+STEP 1: AFTER CLONING THE PROJECT
+================================================================================
+
+# Install dependencies
+pip install -r requirements.txt
+
+# That's it! The trained model is already included in output/final_model/
+
+
+================================================================================
+STEP 2: RUN THE INTERACTIVE TERMINAL
+================================================================================
+
+# Launch interactive chat (RECOMMENDED)
+python chat.py
+
+# Alternative: Menu-based interface
+python inference.py
+
+# Quick demo with 5 examples
+python quick_demo.py
+
+
+================================================================================
+HOW TO USE INTERACTIVE TERMINAL
+================================================================================
+
+After running: python chat.py
+
+1. Type your coding task (e.g., "sort a list of numbers")
+2. Press Enter to generate code
+3. Type 'quit' or 'exit' to stop
+4. Type 'clear' to clear screen
+
+
+================================================================================
+STEP 3: VIEW THE DATASET
+================================================================================
+
+# Option 1: View 5 sample records in terminal
+python view_dataset.py
+
+# Option 2: Export to readable CSV file
+python export_readable_data.py
+# Creates: data/readable_train_data.csv (open in Excel/VS Code)
+
+# Option 3: Recreate the full dataset
+python data_preparation.py
+
+
+================================================================================
+OTHER USEFUL COMMANDS
+================================================================================
+
+# View training results summary
+python view_results.py
+
+# Evaluate model performance
+python evaluate.py
+
+# Verify setup
+python setup.py
+
+# Retrain model from scratch (takes 50-60 min on CPU)
+python data_preparation.py
+python train.py
+
+
+================================================================================
+DATASET INFORMATION
+================================================================================
+
+Location: ./data/train and ./data/val
+Format: Instruction + Response pairs
+Size: 500 training samples, 100 validation samples
+
+Sample:
+  Instruction: "Check if number is prime"
+  Response: Python function code
+
+Note: Dataset folder (data/) is in .gitignore and won't be pushed to GitHub
+
+
+================================================================================
+FILES INCLUDED IN GITHUB PUSH
+================================================================================
+
+INCLUDED (will be pushed):
+✓ Python source files (.py)
+✓ requirements.txt
+✓ config.py
+✓ output/final_model/ (trained model - 7.5 MB)
+
+EXCLUDED (in .gitignore, won't be pushed):
+✗ data/ folder (dataset)
+✗ .venv/ (virtual environment)
+✗ __pycache__/
+✗ output/checkpoint-*/
+✗ output/runs/ (TensorBoard logs)
+
+Result: Your dataset will NOT be added to GitHub (it's in .gitignore)
+
+
+================================================================================
+END OF SETUP GUIDE
+================================================================================
